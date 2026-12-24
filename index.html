@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BrandName | Online courses</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { font-family:Poppins,Arial,sans-serif; color:#252b42; background:#fff; line-height:1.6; }
+a { color:inherit; text-decoration:none; }
+.wrap { width:min(1050px,90%); margin:auto; }
+.hero { min-height:620px; color:#fff; text-align:center; display:flex; flex-direction:column;
+  /* Rasm qo'shish: papkaga hero.jpg nomli rasm tashlang */
+  background:linear-gradient(rgba(12,28,36,.7),rgba(12,28,36,.7)), url("hero.jpg") center/cover, #1d3a48; }
+nav { display:flex; flex-wrap:wrap; align-items:center; gap:28px; padding:22px 0; font-size:14px; }
+nav b { font-size:22px; margin-right:20px; }
+nav .login { margin-left:auto; }
+.btn { display:inline-block; background:#23a6f0; color:#fff; padding:11px 24px; border-radius:5px; font-weight:500; }
+.btn:hover { background:#1788cc; }
+.hero-text { margin:auto; padding:40px 0; }
+h1 { font-size:clamp(36px,7vw,62px); line-height:1.2; margin:12px auto 20px; max-width:620px; text-transform:uppercase; }
+.hero-text p { max-width:470px; margin:0 auto 28px; }
+section { padding:90px 0; }
+h2 { font-size:30px; }
+.muted { color:#737373; font-size:14px; max-width:420px; margin:10px 0; }
+.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:30px; margin-top:40px; }
+.card { padding:36px 30px; box-shadow:0 8px 30px rgba(0,0,0,.08); border-radius:6px; }
+.icon { width:56px; height:56px; border-radius:6px; display:grid; place-items:center; font-size:26px; margin-bottom:20px; }
+.card hr { width:50px; border:0; border-top:2px solid #e74040; margin:14px 0; }
+.courses { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:60px; align-items:center; }
+.art { background:#ffe6e6; border-radius:12px; aspect-ratio:4/3; display:grid; place-items:center; font-size:110px; overflow:hidden; }
+.art img { width:100%; height:100%; object-fit:cover; }
+.line { width:60px; height:5px; background:#e74040; margin-bottom:20px; }
+.more { color:#23a6f0; font-weight:700; }
+footer { text-align:center; padding:25px; background:#fafafa; font-size:14px; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <nav class="wrap">
+    <b>BrandName</b>
+    <a href="#">Home</a>
+    <a href="#packages">Product</a>
+    <a href="#packages">Pricing</a>
+    <a href="#contact">Contact</a>
+    <a class="login" href="#">Login</a>
+    <a class="btn" href="#courses">Become a member</a>
+  </nav>
+  <div class="hero-text wrap">
+    <span>Online learning</span>
+    <h1>25K+ students trust us</h1>
+    <p>We know how large objects will act, but things on a small scale just do not act that way.</p>
+    <a class="btn" href="#packages">Join us</a>
+  </div>
+</header>
+
+<section id="packages" class="wrap">
+  <h2>Packages that are affordable</h2>
+  <p class="muted">Problems trying to resolve the conflict between the two major realms of classical physics.</p>
+  <div class="cards">
+    <div class="card">
+      <div class="icon" style="background:#ffd9cc">📚</div>
+      <h3>Books Library</h3><hr>
+      <p class="muted">The gradual accumulation of information about atomic and small-scale behaviour.</p>
+    </div>
+    <div class="card">
+      <div class="icon" style="background:#d5f5d0">📈</div>
+      <h3>Sales Planning</h3><hr>
+      <p class="muted">The gradual accumulation of information about atomic and small-scale behaviour.</p>
+    </div>
+    <div class="card">
+      <div class="icon" style="background:#d3ecff">📝</div>
+      <h3>Evaluation Time</h3><hr>
+      <p class="muted">The gradual accumulation of information about atomic and small-scale behaviour.</p>
+    </div>
+  </div>
+</section>
+
+<section id="courses" class="wrap courses">
+  <!-- Rasm qo'yish uchun 👨‍🎓 o'rniga: <img src="course.jpg" alt="Student"> -->
+  <div class="art">👨‍🎓</div>
+  <div>
+    <div class="line"></div>
+    <h2>Watch our Courses</h2>
+    <p class="muted">Problems trying to resolve the conflict between the two major realms of classical physics: Newtonian mechanics.</p>
+    <a class="more" href="#">Learn more ›</a>
+  </div>
+</section>
+
+<footer id="contact">© 2026 BrandName</footer>
+
+</body>
+</html>
